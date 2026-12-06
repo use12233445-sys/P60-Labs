@@ -16,3 +16,5 @@ Through this course, I am learning about:
 - Digital skills and productivity tools
 
 This repository contains my Computing Essentials lab activities.
+
+I have successfully created my first GitHub repository as part of Computing Essentials Lab Activity 9.3.
